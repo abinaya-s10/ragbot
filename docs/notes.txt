@@ -1,0 +1,4 @@
+My name is AbiKumar. I am learning Python.
+My project is a RAG bot.
+A RAG bot searches documents and answers questions.
+RAG means Retrieval Augmented Generation.
